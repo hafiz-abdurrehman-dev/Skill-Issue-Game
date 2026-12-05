@@ -5,9 +5,12 @@ at FAST NUCES Lahore. The game constantly tries to trick the player and
 make fun of them every time they fail.
 
 ## Screenshots
-![Title screen](screenshots/title.png)
-![Loading screen](screenshots/loading.png)
-![Level 1](screenshots/level1.png)
+![Title screen](Screenshots/title.png)
+![Loading screen](Screenshots/loading.png)
+![Level 1](Screenshots/level1.png)
+
+## GamePlay
+![GamePlay](Gameplay/GamePlay.mp4)
 
 ## Features
 - Title screen with moving clouds and background music
