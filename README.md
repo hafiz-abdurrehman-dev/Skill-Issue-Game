@@ -10,7 +10,7 @@ make fun of them every time they fail.
 ![Level 1](Screenshots/level1.png)
 
 ## GamePlay
-![GamePlay](Gameplay/GamePlay.mp4)
+![GamePlay](Gameplay/GamePlay.gif)
 
 ## Features
 - Title screen with moving clouds and background music
